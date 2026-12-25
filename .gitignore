@@ -1,0 +1,42 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+tf_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.weights
+
+# Dataset files (uncomment if you don't want to push datasets)
+# data/
+# datasets/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
